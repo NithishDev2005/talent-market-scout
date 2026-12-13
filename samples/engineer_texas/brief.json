@@ -1,0 +1,59 @@
+{
+  "role": "Backend Software Engineer",
+  "location": "Austin, Texas",
+  "summary": "This market brief analyzes 17 Backend Software Engineer postings in Austin, Texas. It highlights robust recent activity with 7 postings in the last 7 days, a median salary of $170,425 based on 6 disclosed listings, and Java as a leading technical requirement.",
+  "insights": [
+    {
+      "finding": "Market volume shows 17 total postings available, with 7 posted in the last 7 days indicating active hiring.",
+      "confidence": "Medium",
+      "evidence_count": 17
+    },
+    {
+      "finding": "Top employers in the region include Coinbase, Trend Micro, Fathom Management LLC, and Oracle, each contributing 2 postings.",
+      "confidence": "Low",
+      "evidence_count": 8
+    },
+    {
+      "finding": "Salary disclosure rate is 35.3%, with 6 out of 17 postings explicitly disclosing pay ranging from a minimum of $115,000 to a maximum of $187,600.",
+      "confidence": "Low",
+      "evidence_count": 6
+    },
+    {
+      "finding": "Java is the most frequently requested skill, appearing in 2 postings.",
+      "confidence": "Low",
+      "evidence_count": 2
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Backend Software Engineer",
+    "salary_band": "USD $115,000 - $187,600 annual (Median: $170,425, P25: $115,000, P75: $181,900 based on 6 disclosed postings)",
+    "top_skills": [
+      "Java",
+      "Python",
+      "SQL Server",
+      ".NET",
+      "ASP.NET Core",
+      "Node.js"
+    ]
+  },
+  "hiring_outlook": {
+    "status": "Competitive",
+    "reason": "Moderate market volume of 17 active postings with multiple enterprise and tech employers competing for talent."
+  },
+  "run_notes": {
+    "questions_asked": [
+      "What specific type of engineering role are you looking for (e.g., Software, Mechanical, Civil)?",
+      "Which specific city in Texas is this role located in, or is it statewide/remote?"
+    ],
+    "answers_given": [
+      "Backend Software Engineer",
+      "Austin, Texas"
+    ],
+    "postings_analyzed": 17,
+    "assumptions": [
+      "Intake assessment: The role is too generic ('Engineer') and the location is overly broad.",
+      "Search plan: titles=['Backend Software Engineer', 'Software Engineer'], where='Austin, Texas', country='us', max_days_old=30",
+      "Salary statistics are derived exclusively from the 6 explicitly disclosed postings."
+    ]
+  }
+}

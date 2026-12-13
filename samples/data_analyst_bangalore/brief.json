@@ -1,0 +1,58 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "The Data Analyst market in Bangalore shows steady demand with 49 postings analyzed over the last 30 days and 19 postings added in the last 7 days. Explicit salary disclosure is relatively low at 10.2%, with a disclosed median annual salary of INR 1,450,000.",
+  "insights": [
+    {
+      "finding": "Market demand is active with 49 total postings analyzed in the last 30 days and 19 postings in the last 7 days.",
+      "confidence": "High",
+      "evidence_count": 49
+    },
+    {
+      "finding": "Eurofins GSC IT DC leads hiring activity with 3 postings, followed by Smiths Detection, Target, and Euromonitor with 2 postings each.",
+      "confidence": "Medium",
+      "evidence_count": 10
+    },
+    {
+      "finding": "SQL is the most frequently required skill, appearing in 4 postings.",
+      "confidence": "Low",
+      "evidence_count": 4
+    },
+    {
+      "finding": "Data Governance and Reporting are key functional skills, each appearing in 3 postings.",
+      "confidence": "Low",
+      "evidence_count": 3
+    },
+    {
+      "finding": "Explicit salary disclosure is low, with only 5 out of 49 postings providing a pay range.",
+      "confidence": "Low",
+      "evidence_count": 5
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "salary_band": "INR 850,000 to INR 1,775,000 annual (Based on disclosed median of INR 1,450,000, p25 of INR 850,000, and p75 of INR 1,775,000 from 5 disclosing postings)",
+    "top_skills": [
+      "SQL",
+      "Data Governance",
+      "Reporting",
+      "Analytics",
+      "Power BI",
+      "Python"
+    ]
+  },
+  "hiring_outlook": {
+    "status": "Competitive",
+    "reason": "Steady posting volume combined with a low salary disclosure rate of 10.2% indicates a competitive hiring environment for candidates and employers alike."
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "answers_given": [],
+    "postings_analyzed": 49,
+    "assumptions": [
+      "Intake assessment: Both a specific role (Data Analyst) and a clear city market (Bangalore) are provided.",
+      "Search plan: titles=['Data Analyst', 'Data Analytics Specialist'], where='Bangalore', country='in', max_days_old=30",
+      "5 of 49 postings (10.2%) disclosed explicit salary in INR (annualized; 0 predicted salaries excluded)."
+    ]
+  }
+}
